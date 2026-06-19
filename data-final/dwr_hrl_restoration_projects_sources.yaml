@@ -5,7 +5,10 @@
   received_by: Lucy Andrews
   content: Habitat restoration polygons maintained in DWR's Atlas, including many
     not in HRL
-  notes: ~
+  notes: Dos Rios Ranch Floodplain Expansion and Ecosystem Restoration Project geometry
+    replaced with Dos Rios Norte Project Boundary from River Partners ArcGIS Online
+    FeatureServer https://services6.arcgis.com/0UoqIaZa2qLo6ZrL/arcgis/rest/services/Dos_Rios_Norte_WFL1/FeatureServer/0
+    on 2026-06-19; source attributes retained.
   raw_directory: data-raw/i07_Habitat_Restoration_Polygons
   metadata_path: data-raw/i07_Habitat_Restoration_Polygons/metadata.yaml
 - source_type: email

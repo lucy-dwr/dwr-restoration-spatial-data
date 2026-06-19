@@ -46,7 +46,7 @@ format_manifest_notes <- function(warnings) {
   paste(c("Build warnings:", notes), collapse = "\n")
 }
 
-submission_date <- "2026-06-03"
+submission_date <- "2026-06-19"
 submission_version <- "v01"
 submission_stem <- paste(submission_date, submission_version, sep = "_")
 submission_gpkg <- file.path("data-final", paste0(submission_stem, ".gpkg"))
@@ -106,7 +106,7 @@ withCallingHandlers({
     uploaded_by = "Lucy Andrews",
     submitted_by = list(
       name = "Lucy Andrews",
-      organization = "California Department of Water Resources",
+      organization = "DWR",
       email = ""
     ),
     agency = "DWR",
